@@ -1,7 +1,11 @@
 <h2>Kontakt</h2>
 <div class="contact-content">
+    <p>Ing. Antonín Vondruška</p>
     <p>V aleji 40, 620 00 Brno</p>
-    <p>Kontaktujte nás na emailu: <a href="mailto:ateliernirvan@gmail.com">ateliernirvan@gmail.com</a></p>
+    <p>IČO 23507063</p>   
+    <p>Zapsáno do živnostnského rejtříku 17.7.2025, </p>
+    <p>pod č. MMB/0348369/2025 a spisovou značkou ZU/MMB/0338911/2025</p>
+    <p>Kontaktujte nás na tel.: +420 734 328 223 či emailu: <a href="mailto:ateliernirvan@gmail.com">ateliernirvan@gmail.com</a></p>
     <div id="social-media">
         <a href="https://www.instagram.com/atelier.nirvan" target="_blank" rel="noopener noreferrer">
             <img src="images/instagram-icon.svg" alt="Instagram" /></a>
